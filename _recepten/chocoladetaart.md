@@ -7,7 +7,7 @@ foto_bron: https://unsplash.com/photos/ufK6dVE4KHA
 categorie: Dessert
 tijd: 120
 porties: 2
-porties_eenheid: "taarten (15 cm)"
+porties_eenheid: "× taart (15 cm)"
 beschrijving: Dunne, krokante zandtaartbodem met een fluweelzachte vulling van pure chocolade (90% en 60%) die langzaam garen in een uitgeschakelde oven. Klaar terwijl je slaapt.
 ingredienten:
   - { hoeveelheid: 400, eenheid: g, naam: "bloem (voor het zanddeeg)" }
