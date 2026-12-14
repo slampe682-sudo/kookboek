@@ -111,6 +111,8 @@ h1, h2 { font-family: Fraunces, Georgia, serif; letter-spacing: -.01em; line-hei
 .ingredienten ul { list-style: none; margin: 0; padding: 0; }
 .ingredienten li { border-bottom: 1px solid var(--line); }
 .ingredienten li:last-child { border-bottom: 0; }
+.ingredienten li.ingr-kop { font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent, #b4532a); padding: .9rem 0 .3rem; border-bottom: 0; }
+.ingredienten li.ingr-kop:first-child { padding-top: 0; }
 .ingredienten label { display: flex; gap: 12px; padding: 10px 0; cursor: pointer; }
 .ingredienten input { accent-color: var(--accent); width: 18px; height: 18px; margin-top: 3px; flex: none; }
 .ingredienten input:checked + span { text-decoration: line-through; color: var(--muted); }

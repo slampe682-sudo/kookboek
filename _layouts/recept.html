@@ -32,6 +32,7 @@ layout: default
       </div>
       <ul>
         {% for i in page.ingredienten %}
+        {% if i.kop %}<li class="ingr-kop">{{ i.kop }}</li>{% continue %}{% endif %}
         <li>
           <label>
             <input type="checkbox">
@@ -79,7 +80,7 @@ layout: default
       url: {{ page.url | relative_url | jsonify }},
       porties: n,
       eenheid: {{ page.porties_eenheid | default: "pers." | jsonify }},
-      items: ingredienten.map(i => ({
+      items: ingredienten.filter(i => !i.kop).map(i => ({
         naam: i.naam,
         eenheid: i.eenheid || '',
         hv: typeof i.hoeveelheid === 'number' ? i.hoeveelheid * n / basis : null
