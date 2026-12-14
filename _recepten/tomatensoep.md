@@ -4,7 +4,7 @@ emoji: 🍅
 foto: /assets/fotos/tomatensoep.jpg
 foto_credit: Ella Olsson / Unsplash
 foto_bron: https://unsplash.com/photos/fxJTl_gDh28
-categorie: Lunch
+categorie: Soep
 tijd: 40
 porties: 4
 beschrijving: Fluweelzachte soep van geroosterde tomaten, paprika en knoflook. Heerlijk met een tosti om in te dippen.

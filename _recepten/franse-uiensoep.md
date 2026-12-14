@@ -4,7 +4,7 @@ emoji: 🧅
 foto: /assets/fotos/franse-uiensoep.jpg
 foto_credit: sheri silver / Unsplash
 foto_bron: https://unsplash.com/photos/FjxEnioTNs0
-categorie: Voorgerecht
+categorie: Soep
 tijd: 90
 porties: 4
 beschrijving: Diep gekaramelliseerde uien in bouillon, gegratineerd met stokbrood en gruyère.
