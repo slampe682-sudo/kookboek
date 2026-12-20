@@ -7,25 +7,23 @@ foto_credit: Marianna OLE / Unsplash
 foto_bron: https://unsplash.com/photos/white-and-brown-ceramic-cake-4El3DUkQs2g
 categorie: Dessert
 tijd: 30
-porties: 6
-beschrijving: Het Italiaanse koffiedessert met lange vingers en luchtige mascarponeroom. Maak hem een dag van tevoren.
+porties: 4
+beschrijving: "Saverio's tiramisu, naar het recept van Trinity Restaurant in Londen. Zonder eiwit maar met een stevige sabayon van eidooier, demerarasuiker en amaretto, opgeklopt met mascarpone en slagroom. Afgemaakt met geraspte chocolade."
 ingredienten:
-  - { hoeveelheid: 4, eenheid: "", naam: "zeer verse eieren, gesplitst" }
-  - { hoeveelheid: 100, eenheid: g, naam: suiker }
-  - { hoeveelheid: 500, eenheid: g, naam: mascarpone }
-  - { hoeveelheid: 300, eenheid: ml, naam: "sterke espresso, afgekoeld" }
-  - { hoeveelheid: 3, eenheid: el, naam: "amaretto of marsala (optioneel)" }
-  - { hoeveelheid: 250, eenheid: g, naam: lange vingers (savoiardi) }
-  - { hoeveelheid: 2, eenheid: el, naam: ongezoete cacaopoeder }
-  - { naam: snufje zout }
-tip: Zwangeren of kleine kinderen eten mee? Gebruik dan gepasteuriseerd ei uit de koeling, of klop de dooiers met de suiker au bain-marie tot 70 °C.
+  - { hoeveelheid: 8, eenheid: "", naam: eidooiers }
+  - { hoeveelheid: 100, eenheid: g, naam: demerarasuiker }
+  - { hoeveelheid: 50, eenheid: ml, naam: amaretto }
+  - { hoeveelheid: 100, eenheid: ml, naam: slagroom }
+  - { hoeveelheid: 400, eenheid: g, naam: mascarpone }
+  - { hoeveelheid: 6, eenheid: "", naam: "enkele espresso's (ca. 180 ml), afgekoeld" }
+  - { hoeveelheid: 200, eenheid: g, naam: "lange vingers (savoiardi), ca. 20 stuks" }
+  - { hoeveelheid: 30, eenheid: g, naam: "pure chocolade, om te raspen" }
+tip: "Een sabayon klop je traditioneel au bain-marie: zo lost de demerarasuiker beter op en wordt de dooier verwarmd tot ca. 70 °C, wat veiliger is voor zwangeren en kleine kinderen. Laat de sabayon wel helemaal afkoelen voordat de mascarpone erbij gaat. Recept: Saverio's Tiramisu, Trinity Restaurant (Londen)."
 ---
 
-1. Klop de eidooiers met de suiker in 3–4 minuten tot een lichte, dikke crème.
-2. Voeg de mascarpone toe en klop kort tot een gladde massa. Niet te lang, anders gaat het schiften.
-3. Klop de eiwitten met een snufje zout stijf in een schone, vetvrije kom. Spatel ze in twee delen voorzichtig door het mascarponemengsel.
-4. Meng de espresso met de amaretto in een diep bord.
-5. Haal de lange vingers één voor één heel kort (1–2 seconden per kant) door de koffie en leg ze naast elkaar in een schaal van ongeveer 20 × 30 cm.
-6. Schep de helft van de mascarponeroom erover en strijk glad. Herhaal met een tweede laag lange vingers en de rest van de room.
-7. Dek af en laat minstens 6 uur, liefst een nacht, opstijven in de koelkast.
-8. Bestuif vlak voor het serveren met cacaopoeder door een zeefje.
+1. **Sabayon:** klop de eidooiers, demerarasuiker en amaretto in een hittebestendige kom boven een pan zacht kokend water (de kom mag het water niet raken). Blijf 6–8 minuten kloppen tot het mengsel licht, dik en stevig is: als je de garde optilt, blijft er een spoor op het oppervlak liggen. Haal van het vuur en klop door tot de sabayon is afgekoeld.
+2. **Room:** voeg de slagroom en mascarpone toe aan de sabayon en klop door tot een stevige, gladde crème.
+3. **Koffie:** giet de afgekoelde espresso in een diep bord.
+4. **Opbouwen:** haal de lange vingers één voor één kort door de espresso en leg een laag in een schaal (of verdeel over 4 glazen). Schep de helft van de crème erover en strijk glad. Herhaal: nog een laag gedrenkte lange vingers en de rest van de crème.
+5. **Afmaken:** rasp de pure chocolade er royaal over.
+6. Dek af en laat minstens 4 uur, liefst een nacht, opstijven in de koelkast.
