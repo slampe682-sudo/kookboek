@@ -5,6 +5,8 @@ foto: /assets/fotos/tiramisu.jpg
 foto_positie: center 85%
 foto_credit: Marianna OLE / Unsplash
 foto_bron: https://unsplash.com/photos/white-and-brown-ceramic-cake-4El3DUkQs2g
+video: aUrSDMtzsEc
+video_credit: Adam Byatt (YouTube)
 categorie: Dessert
 tijd: 30
 porties: 4

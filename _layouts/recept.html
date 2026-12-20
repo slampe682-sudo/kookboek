@@ -49,6 +49,12 @@ layout: default
     <section class="bereiding">
       <h2>Bereiding</h2>
       {{ content }}
+      {% if page.video %}
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ page.video }}" title="Video: {{ page.title }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      {% if page.video_credit %}<p class="klein">Video: {{ page.video_credit }}</p>{% endif %}
+      {% endif %}
       {% if page.tip %}<aside class="tip"><b>Tip:</b> {{ page.tip }}</aside>{% endif %}
       <div class="acties">
         <button type="button" class="btn" onclick="window.print()">Afdrukken</button>
